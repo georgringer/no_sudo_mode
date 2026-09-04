@@ -1,2 +1,2 @@
-# cat=import module/1; type=string; label=Skip for domaisn
+# cat=import module/1; type=string; label=Skip for domains
 skipDomains = |.*\.ddev.site|,|^internal\.example\.com$|
